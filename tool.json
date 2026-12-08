@@ -1,16 +1,27 @@
 {
-  "id": "coolcode-tool-template",
-  "title": "CoolCode Tool Starter",
-  "description": "A browser-only example that trims lines and removes exact duplicates.",
-  "category": "security",
-  "tags": ["text", "lines", "duplicates"],
-  "icon": "scan-search",
-  "url": "/coolcode-tool-template/",
-  "source": "https://github.com/jsdyer/coolcode-tool-template",
+  "id": "deviceledger",
+  "title": "Device Ledger",
+  "description": "Find a Health Canada licence by number, listed company, licence name or exact device identifier. Compare active and archived entries.",
+  "category": "field-kit",
+  "tags": [
+    "MDALL",
+    "medical",
+    "devices",
+    "manufacturer",
+    "licence",
+    "identifier",
+    "Health",
+    "Canada",
+    "archived",
+    "class"
+  ],
+  "icon": "hand-heart",
+  "url": "/deviceledger/",
+  "source": "https://github.com/jsdyer/deviceledger",
   "hosting": "project",
   "access": "browser",
   "data_info": {
-    "mode": "local",
-    "detail": "The browser reads the text you paste and compares its lines."
+    "mode": "snapshot",
+    "detail": "Health Canada MDALL licence, company and identifier exports are checked daily. Verify the current entry at Health Canada."
   }
 }
