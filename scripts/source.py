@@ -39,16 +39,16 @@ def fetch(url, key, seed, limit=65000000):
             time.sleep(3 * (attempt + 1))
 
 
-def save(name, obj):
-    p = OUT / name
+def save(name, obj, directory=OUT):
+    p = directory / name
     p.parent.mkdir(parents=True, exist_ok=True)
-    p.write_text(json.dumps(obj, ensure_ascii=False, separators=(",", ":")) + "\n")
+    p.write_text(json.dumps(obj, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
 
 
-def status(seed, **details):
+def status(seed, directory=OUT, **details):
     t = (
         datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
         if not seed
         else None
     )
-    save("status.json", dict(checked_at=t, **details))
+    save("status.json", dict(checked_at=t, **details), directory)
